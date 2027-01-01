@@ -1,11 +1,65 @@
 ---
+description: I build things, and teams that build them.
 ---
-<header class="head"><h1>I build things, and teams that build them.</h1></header>
+<div class="specks" aria-hidden="true"><i style="left:70.4%;width:6px;height:6px;animation-duration:18.4s;animation-delay:-6.4s"></i><i style="left:29.3%;width:6px;height:6px;animation-duration:15.0s;animation-delay:-21.5s"></i><i style="left:40.2%;width:6px;height:6px;animation-duration:25.9s;animation-delay:-10.8s"></i><i style="left:94.9%;width:4px;height:4px;animation-duration:25.9s;animation-delay:-0.0s"></i><i style="left:21.6%;width:4px;height:4px;animation-duration:26.7s;animation-delay:-13.2s"></i><i style="left:97.1%;width:6px;height:6px;animation-duration:19.6s;animation-delay:-2.0s"></i><i style="left:62.7%;width:4px;height:4px;animation-duration:24.9s;animation-delay:-7.6s"></i><i style="left:9.5%;width:3px;height:3px;animation-duration:18.7s;animation-delay:-27.0s"></i><i style="left:75.3%;width:6px;height:6px;animation-duration:15.7s;animation-delay:-6.9s"></i><i style="left:10.9%;width:5px;height:5px;animation-duration:14.8s;animation-delay:-22.3s"></i><i style="left:18.4%;width:4px;height:4px;animation-duration:21.8s;animation-delay:-12.5s"></i><i style="left:19.7%;width:3px;height:3px;animation-duration:24.2s;animation-delay:-3.7s"></i><i style="left:64.1%;width:3px;height:3px;animation-duration:15.6s;animation-delay:-11.8s"></i><i style="left:21.9%;width:6px;height:6px;animation-duration:17.8s;animation-delay:-27.2s"></i><i style="left:79.7%;width:6px;height:6px;animation-duration:18.3s;animation-delay:-24.8s"></i><i style="left:21.6%;width:4px;height:4px;animation-duration:19.5s;animation-delay:-23.9s"></i><i style="left:63.9%;width:3px;height:3px;animation-duration:15.4s;animation-delay:-27.7s"></i><i style="left:21.9%;width:3px;height:3px;animation-duration:17.6s;animation-delay:-21.6s"></i><i style="left:33.2%;width:3px;height:3px;animation-duration:18.1s;animation-delay:-2.1s"></i><i style="left:9.8%;width:3px;height:3px;animation-duration:22.2s;animation-delay:-6.8s"></i><i style="left:59.9%;width:4px;height:4px;animation-duration:19.2s;animation-delay:-12.7s"></i><i style="left:95.0%;width:4px;height:4px;animation-duration:20.8s;animation-delay:-16.1s"></i><i style="left:85.9%;width:3px;height:3px;animation-duration:16.6s;animation-delay:-4.3s"></i><i style="left:90.0%;width:6px;height:6px;animation-duration:25.4s;animation-delay:-7.0s"></i></div>
+<header class="hero">
+  <h1>Look closer.</h1>
+  <p>I build things, and teams that build them.</p>
+  <div class="art" id="art">
+    {% include art/abstract.svg %}
+    <div class="lens">
+      <div class="scene" data-found="There: an engineer who builds things.">{% include art/desk.svg %}</div>
+    </div>
+  </div>
+  <p class="cap" id="cap" aria-live="polite">Something is hidden here. <span class="mouse">Move over</span><span class="tap">Tap</span> the drawing to find it.</p>
+  <div class="btns">
+    <button type="button" id="swap">Hide something else</button>
+    <button type="button" id="show" aria-pressed="false">Give up and reveal</button>
+  </div>
+</header>
+<noscript><style>.btns,.cap{display:none}</style></noscript>
+<section class="building">
+  <div class="top"><h2>Building</h2><a href="https://github.com/noppanit">GitHub →</a></div>
+  <a class="board" href="https://github.com/noppanit" aria-label="See my work on GitHub">{% include art/board.svg %}</a>
+  <p class="note">A drawing, not a chart. The real thing is on GitHub.</p>
+</section>
 <section>
+  <div class="top"><h2>Writing</h2></div>
   <ul class="list">
-    {%- for post in site.posts limit: 8 %}
+    {%- for post in site.posts limit: 6 %}
     <li><a href="{{ post.url | relative_url }}">{{ post.title }}<span>{% if post.recipe %}Recipe{% else %}{{ post.date | date: "%Y" }}{% endif %}</span></a></li>
     {%- endfor %}
   </ul>
   <div class="ends"><a href="{{ '/writing/' | relative_url }}">All writing →</a><a href="{{ '/recipes/' | relative_url }}">All recipes →</a></div>
 </section>
+{%- comment %} Kept last so the top of the page arrives first. {% endcomment %}
+<template id="more">
+  <div class="scene" data-found="There: the same person, building a team." hidden>{% include art/team.svg %}</div>
+  <div class="scene" data-found="There: the same person, baking." hidden>{% include art/kitchen.svg %}</div>
+</template>
+<script>
+(() => {
+  const $ = id => document.getElementById(id), art = $('art'), cap = $('cap'), show = $('show');
+  art.querySelector('.lens').append($('more').content);
+  const scenes = [...art.querySelectorAll('.scene')];
+  const hint = cap.innerHTML;
+  let n = 0, all = false;
+  const say = () => {
+    cap.innerHTML = all ? scenes[n].dataset.found : hint;
+    show.textContent = all ? 'Hide it again' : 'Give up and reveal';
+    show.setAttribute('aria-pressed', all);
+    art.classList.toggle('all', all);
+  };
+  const look = e => {
+    const r = art.getBoundingClientRect();
+    if (!r.width) return;
+    art.style.setProperty('--x', ((e.clientX - r.left) / r.width * 100).toFixed(1));
+    art.style.setProperty('--y', ((e.clientY - r.top) / r.height * 100).toFixed(1));
+  };
+  // A mouse drags the lens around; a finger taps, so swiping still scrolls the page.
+  art.addEventListener('pointermove', e => e.pointerType !== 'touch' && look(e));
+  art.addEventListener('click', look);
+  $('swap').onclick = () => { scenes[n].hidden = true; n = (n + 1) % scenes.length; scenes[n].hidden = false; if (all) say(); };
+  show.onclick = () => { all = !all; say(); };
+})();
+</script>
