@@ -102,12 +102,12 @@ bundle exec jekyll serve --livereload
 ├── _posts/              # Blog posts (Markdown)
 ├── _site/               # Generated site (do not edit)
 ├── images/              # Site images
-├── stylesheets/         # CSS files
 ├── AGENTS.md            # Shared coding-agent instructions
 ├── CLAUDE.md            # Imports AGENTS.md for Claude Code
 ├── Gemfile              # Ruby dependency constraints
 ├── Gemfile.lock         # Locked Ruby dependencies
 ├── index.html           # Homepage
+├── writing.html         # All journal posts at /writing/
 └── recipes.html         # Dynamic recipe index at /recipes/
 ```
 

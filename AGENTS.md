@@ -29,13 +29,12 @@ This is a personal blog built with **Jekyll 4.4** and deployed to **GitHub Pages
 ```
 .
 ├── _config.yml           # Jekyll configuration
-├── _includes/            # Reusable HTML components (head.html, pagination.html, etc.)
+├── _includes/            # head.html, cube.html, CSS (inlined into every page), art/ (pencil drawings)
 ├── _layouts/             # Page templates (default.html)
 ├── _posts/               # Blog posts (Markdown files)
 │   └── YYYY-MM-DD-title.md
 ├── _site/                # Generated site (gitignored, do not commit)
 ├── images/               # Site images
-├── stylesheets/          # CSS files (style.css, syntax.css)
 ├── wp-content/uploads/   # Legacy WordPress uploads
 ├── .github/workflows/    # GitHub Actions workflows
 ├── Gemfile               # Ruby dependency constraints
@@ -43,6 +42,7 @@ This is a personal blog built with **Jekyll 4.4** and deployed to **GitHub Pages
 ├── README.md             # User-facing documentation
 ├── AGENTS.md             # Shared coding-agent instructions
 ├── CLAUDE.md             # Imports AGENTS.md for Claude Code
+├── writing.html          # All journal posts by year at /writing/
 └── recipes.html          # Dynamic recipe index at /recipes/
 ```
 
@@ -84,6 +84,14 @@ recipe_type: Dinner
 recipe_summary: A quick weeknight dish.
 ---
 ```
+
+### Choosing What Is Under the Cube
+
+Every post ends with a floating cube that lifts when clicked. Set `hidden:` in the front matter to choose what is under it: `bubble`, `crumbs` or `cube`. Recipes default to `crumbs` and other posts to `cube`. To add a drawing, create `_includes/art/hidden-NAME.svg` (coordinates inside the cube, about x 345-455 and y 140-255) and add a case to `_includes/cube.html`. Do not hint at the cube anywhere on the site.
+
+### Keeping It Fast
+
+CSS is inlined from `_includes/*.css`, fonts are system fonts, and there are no JavaScript libraries. Avoid adding external stylesheets, web fonts or scripts to the layout. Post images load lazily. Keep new images under about 300 KB and 1400 px wide.
 
 ### Building the Site Locally
 

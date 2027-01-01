@@ -2,18 +2,11 @@
 title: Recipes
 permalink: /recipes/
 description: A small collection of recipes from Noppanit's kitchen.
+intro: A small collection of recipes from my kitchen.
 ---
-
-<p>A small collection of recipes from my kitchen.</p>
-
-<ul class="list pa0">
-  {% assign recipes = site.posts | where: "recipe", true %}
-  {% for recipe in recipes %}
-  <li class="mv2">
-    <a href="{{ recipe.url | relative_url }}" class="db pv1 link blue hover-mid-gray">
-      <span class="fr silver ttu">{{ recipe.recipe_type }}</span>
-      {{ recipe.title }}
-    </a>
-  </li>
-  {% endfor %}
+<ul class="list">
+  {%- assign recipes = site.posts | where: "recipe", true %}
+  {%- for recipe in recipes %}
+  <li><a href="{{ recipe.url | relative_url }}">{{ recipe.title }}<span>{{ recipe.recipe_type }}</span></a></li>
+  {%- endfor %}
 </ul>

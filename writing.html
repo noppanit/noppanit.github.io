@@ -1,0 +1,16 @@
+---
+title: Writing
+permalink: /writing/
+description: Every post on noppanit.com, by year.
+---
+{% assign years = site.posts | where_exp: "post", "post.recipe != true" | group_by_exp: "post", "post.date | date: '%Y'" %}
+{%- for year in years %}
+<section class="year">
+  <h2>{{ year.name }}</h2>
+  <ul class="list">
+    {%- for post in year.items %}
+    <li><a href="{{ post.url | relative_url }}">{{ post.title }}<span>{{ post.date | date: "%b %-d" }}</span></a></li>
+    {%- endfor %}
+  </ul>
+</section>
+{%- endfor %}

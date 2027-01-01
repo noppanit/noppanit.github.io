@@ -1,14 +1,11 @@
 ---
 ---
-
-<ul class="list pa0">
-  {% assign posts = site.posts | where_exp: "post", "post.recipe != true" %}
-  {% for post in posts %}
-  <li class="mv2">
-    <a href="{{ site.url }}{{ post.url }}" class="db pv1 link blue hover-mid-gray">
-      <time class="fr silver ttu">{{ post.date | date_to_string }} </time>
-      {{ post.title }}
-    </a>
-  </li>
-  {% endfor %}
-</ul>
+<header class="head"><h1>I build things, and teams that build them.</h1></header>
+<section>
+  <ul class="list">
+    {%- for post in site.posts limit: 8 %}
+    <li><a href="{{ post.url | relative_url }}">{{ post.title }}<span>{% if post.recipe %}Recipe{% else %}{{ post.date | date: "%Y" }}{% endif %}</span></a></li>
+    {%- endfor %}
+  </ul>
+  <div class="ends"><a href="{{ '/writing/' | relative_url }}">All writing →</a><a href="{{ '/recipes/' | relative_url }}">All recipes →</a></div>
+</section>

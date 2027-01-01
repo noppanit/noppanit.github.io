@@ -20,7 +20,6 @@ url: "https://www.noppanit.com" # the base hostname & protocol for your site, e.
 enforce_ssl: www.noppanit.com
 twitter_username: noppanit
 github_username:  noppanit
-signoff: "noppanit"
 
 # Google Analytics 4 Measurement ID (G-XXXXXXXXXX). Leave empty to disable.
 # The tag is only emitted in production builds (JEKYLL_ENV=production).
@@ -28,10 +27,12 @@ google_analytics: G-K66WSEGX1C
 
 # Primary navigation
 links:
-  - name: Journal
-    url: /
-  - name: Recipes
-    url: /recipes/
+  - name: GitHub
+    url: https://github.com/noppanit
+  - name: LinkedIn
+    url: https://www.linkedin.com/in/noppanit/
+  - name: X
+    url: https://x.com/noppanit
 
 # Build settings
 markdown: kramdown
