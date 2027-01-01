@@ -33,6 +33,7 @@ This is a personal blog built with **Jekyll 4.4** and deployed to **GitHub Pages
 ├── _layouts/             # Page templates (default.html)
 ├── _posts/               # Blog posts (Markdown files)
 │   └── YYYY-MM-DD-title.md
+├── _recipes/             # Recipe backup, not published
 ├── _site/                # Generated site (gitignored, do not commit)
 ├── images/               # Site images
 ├── wp-content/uploads/   # Legacy WordPress uploads
@@ -42,8 +43,7 @@ This is a personal blog built with **Jekyll 4.4** and deployed to **GitHub Pages
 ├── README.md             # User-facing documentation
 ├── AGENTS.md             # Shared coding-agent instructions
 ├── CLAUDE.md             # Imports AGENTS.md for Claude Code
-├── writing.html          # All journal posts by year at /writing/
-└── recipes.html          # Dynamic recipe index at /recipes/
+└── writing.html          # All journal posts by year at /writing/
 ```
 
 ## Common Tasks
@@ -72,22 +72,13 @@ Your post content here...
 4. Preview locally: `bundle exec jekyll serve`
 5. Commit and push to `source` branch
 
-### Creating a Recipe Post
+### Recipes
 
-`recipes.html` dynamically lists posts with `recipe: true`. Use recipe metadata like this:
-
-```yaml
----
-title: Your Recipe
-recipe: true
-recipe_type: Dinner
-recipe_summary: A quick weeknight dish.
----
-```
+Recipes are no longer on this site. `_recipes/` keeps the Markdown files as a backup for a separate recipe website. Jekyll does not build that folder. Do not move them back to `_posts/` or link to them.
 
 ### Choosing What Is Under the Cube
 
-Every post ends with a floating cube that lifts when clicked. Set `hidden:` in the front matter to choose what is under it: `bubble`, `crumbs` or `cube`. Recipes default to `crumbs` and other posts to `cube`. To add a drawing, create `_includes/art/hidden-NAME.svg` (coordinates inside the cube, about x 345-455 and y 140-255) and add a case to `_includes/cube.html`. Do not hint at the cube anywhere on the site.
+Every post ends with a floating cube that lifts when clicked. Set `hidden:` in the front matter to choose what is under it: `bubble`, `crumbs` or `cube`. The default is `cube`. To add a drawing, create `_includes/art/hidden-NAME.svg` (coordinates inside the cube, about x 345-455 and y 140-255) and add a case to `_includes/cube.html`. Do not hint at the cube anywhere on the site.
 
 ### Keeping It Fast
 

@@ -6,7 +6,7 @@
   {%- assign doc_title = page.title | default: "Page not found" | append: " - " | append: site.title -%}
 {%- endif -%}
 {%- if page.date -%}
-  {%- assign doc_desc = page.recipe_summary | default: page.description -%}
+  {%- assign doc_desc = page.description -%}
   {%- unless doc_desc -%}{%- assign doc_desc = page.excerpt | default: page.content | strip_html | normalize_whitespace | truncate: 155 -%}{%- endunless -%}
 {%- else -%}
   {%- assign doc_desc = page.description | default: site.description -%}

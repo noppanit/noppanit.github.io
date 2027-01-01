@@ -27,10 +27,10 @@ description: I build things, and teams that build them.
   <div class="top"><h2>Writing</h2></div>
   <ul class="list">
     {%- for post in site.posts limit: 6 %}
-    <li><a href="{{ post.url | relative_url }}">{{ post.title }}<span>{% if post.recipe %}Recipe{% else %}{{ post.date | date: "%Y" }}{% endif %}</span></a></li>
+    <li><a href="{{ post.url | relative_url }}">{{ post.title }}<span>{{ post.date | date: "%Y" }}</span></a></li>
     {%- endfor %}
   </ul>
-  <div class="ends"><a href="{{ '/writing/' | relative_url }}">All writing →</a><a href="{{ '/recipes/' | relative_url }}">All recipes →</a></div>
+  <div class="ends"><a href="{{ '/writing/' | relative_url }}">All writing →</a></div>
 </section>
 {%- comment %} Kept last so the top of the page arrives first. {% endcomment %}
 <template id="more">

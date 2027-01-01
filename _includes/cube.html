@@ -1,9 +1,9 @@
 {%- comment -%}
   Something is under the cube. Pick it with `hidden:` in a post's front matter:
-  bubble, crumbs or cube. Recipes default to crumbs, everything else to cube.
+  bubble, crumbs or cube. Defaults to cube.
 {%- endcomment -%}
 {%- assign under = page.hidden -%}
-{%- unless under -%}{%- if page.recipe -%}{%- assign under = "crumbs" -%}{%- else -%}{%- assign under = "cube" -%}{%- endif -%}{%- endunless %}
+{%- unless under -%}{%- assign under = "cube" -%}{%- endunless %}
 <button class="box" type="button" aria-label="Floating cube" aria-pressed="false" onclick="this.setAttribute('aria-pressed',this.getAttribute('aria-pressed')!='true')"><svg viewBox="325 120 150 160" aria-hidden="true" fill="none" stroke-linecap="round">
 {%- case under -%}
 {%- when "bubble" -%}{%- include art/hidden-bubble.svg -%}
