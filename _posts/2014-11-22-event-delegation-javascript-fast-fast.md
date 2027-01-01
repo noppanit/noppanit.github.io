@@ -50,7 +50,7 @@ Then we will have JavaScript like this
 ```
 
 If you open your html page on Chrome you should see something like this.  
-<img src="https://www.noppanit.com/wp-content/uploads/2014/11/Screen-Shot-2014-11-21-at-7.06.19-PM.png" />
+<img src="/wp-content/uploads/2014/11/Screen-Shot-2014-11-21-at-7.06.19-PM.webp" />
 
 If you go down to where JavaScript is executed You will see it takes around **37ms** to execute the snippet.  
 
@@ -70,7 +70,7 @@ Now change your snippet to be event delegation
 
 And refresh the page you should see something like this.  
 
-<img src="https://www.noppanit.com/wp-content/uploads/2014/11/Screen-Shot-2014-11-21-at-7.12.02-PM.png" />
+<img src="/wp-content/uploads/2014/11/Screen-Shot-2014-11-21-at-7.12.02-PM.webp" />
 
 Now it will only take **2ms** to execute the snippet. It&#8217;s because the event is added to one element not 1000 of them. 
 

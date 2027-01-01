@@ -10,7 +10,7 @@ tags:
   - luxembourg
 ---
 <p style="text-align: center;">
-  <a href="#" rel="attachment wp-att-1016"><img class="aligncenter  wp-image-1016 cool_border" alt="Mullerthal Trail" src="https://www.noppanit.com/wp-content/uploads/2013/01/IMG_0021-edited-682x1024.jpg" width="477" height="717" /></a>
+  <a href="#" rel="attachment wp-att-1016"><img class="aligncenter  wp-image-1016 cool_border" alt="Mullerthal Trail" src="/wp-content/uploads/2013/01/IMG_0021-edited-682x1024.webp" width="477" height="717" /></a>
 </p>
 
 I have been travelling a lot due to work and sometimes I&#8217;m tried of getting to the airport, catching the train or getting on a crowded bus. So, I thought it would be nice just to get away. And just a couple hours I was in Luxembourg the country where people go there to just tick the box.

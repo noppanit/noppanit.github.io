@@ -41,7 +41,7 @@ Then click 'Start' to capture the packets
 
 2. Once you've submitted your password, you should see that Wireshark has captured something already.
 
-<img src="/wp-content/uploads/2015/10/wireshark-captured-password.jpg" alt="Wireshark with password" />
+<img src="/wp-content/uploads/2015/10/wireshark-captured-password.webp" alt="Wireshark with password" />
 
 without even trying to do anything hard. You can clearly see the password.
 
