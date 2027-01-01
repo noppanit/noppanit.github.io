@@ -21,7 +21,7 @@ Then we went to [Cafe de la Paix][3] which is a cafe under InterContinental hote
 
 I moved on to supposedly one of the best Chocolatiers in Paris, [Jean-Paul Hévin][5]. We bought a box of macaroons and a bag of assortments. I can tell you this is the best macaroons I have ever tasted. I&#8217;m sure you can find far more tastier macaroons in French, but right now this is my number one. The macaroon is really crisp on the outside and soft on the inside. The filling is also really delicious. I can tell you if you&#8217;re looking for a box of macaroons for a gift, you won&#8217;t be disappointed if you get it from here.
 
-[<img src="https://www.noppanit.com/wp-content/uploads/2013/08/Paris-With-P_Tong-111.jpg" alt="Jean Paul Hevin" width="788" height="600" class="aligncenter size-full wp-image-1191" />][6]
+[<img src="/wp-content/uploads/2013/08/Paris-With-P_Tong-111.webp" alt="Jean Paul Hevin" width="788" height="600" class="aligncenter size-full wp-image-1191" />][6]
 
   
 <small><a style="color: #0000ff; text-align: left;" href="https://maps.google.com/maps?f=q&source=embed&hl=en&geocode=&q=Jean+Paul+H%C3%A9vin,+231+Rue+Saint-Honor%C3%A9,+Paris,+France&aq=0&oq=Jean+Paul+&sll=37.0625,-95.677068&sspn=56.243791,135.351563&ie=UTF8&hq=Jean+Paul+H%C3%A9vin,&hnear=231+Rue+Saint-Honor%C3%A9,+75001+Paris,+%C3%8Ele-de-France,+France&ll=48.866221,2.329219&spn=0.006295,0.006295&t=m">View Larger Map</a></small>
@@ -30,7 +30,7 @@ We only have one day in Paris and that week was rainy the whole week. That&#8217
 
 Well, this probably is one of the worse UX design I have ever seen on a machine. I was trying to buy a ticket. The lady at the counter wouldn&#8217;t sell a ticket to me instead she pointed me to this machine. Which the buttons are not English and instead of up or down buttons. I had to rotate the rolling at the centre. Parisians might find this easy, but I struggled with the machine for 2 minutes. What do you think of the UI?
 
-[<img src="https://www.noppanit.com/wp-content/uploads/2013/08/Paris-With-P_Tong-255.jpg" alt="Paris With P_Tong-255" width="800" height="533" class="aligncenter size-full wp-image-1193" />][7]
+[<img src="/wp-content/uploads/2013/08/Paris-With-P_Tong-255.webp" alt="Paris With P_Tong-255" width="800" height="533" class="aligncenter size-full wp-image-1193" />][7]
 
 > Don&#8217;t come to Paris on Sunday. Most shops close on Sunday.
 

@@ -32,7 +32,7 @@ My surprises would be I&#8217;ve neven thought we&#8217;d come up with all these
 
 Reference : [http://www.designjams.org/wiki/Design\_Jam\_London_1][2]
 
-<img src="https://www.noppanit.com/wp-content/uploads/2011/06/Camden-20110623-00022.jpg" alt="User Journey" /> 
+<img src="/wp-content/uploads/2011/06/Camden-20110623-00022.webp" alt="User Journey" /> 
 
 <img src="https://www.noppanit.com/wp-content/uploads/2011/06/Westminster-20110623-00024-300x225.jpg" alt="Design Jam" />
 

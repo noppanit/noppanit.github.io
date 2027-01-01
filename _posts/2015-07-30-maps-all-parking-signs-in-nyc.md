@@ -33,7 +33,7 @@ Here&#8217;s the example.
 
 One thing I learnt was that you cannot just click **Open** and choose the file. What you need to do is to <string>Add Vector Layer</strong>. You can use shortcut **Ctrl+Shift+v**
 
-<img src="/wp-content/uploads/2015/07/Screenshot-2015-07-30-12.55.56.jpg" alt="Add Vector Layer" />
+<img src="/wp-content/uploads/2015/07/Screenshot-2015-07-30-12.55.56.webp" alt="Add Vector Layer" />
 
 ## Export to Google Fusion
 

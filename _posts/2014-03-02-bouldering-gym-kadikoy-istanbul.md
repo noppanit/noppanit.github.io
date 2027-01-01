@@ -25,11 +25,11 @@ You can get the metro to Kadıköy and then walk from there for only 10-15 minut
 
 **Some pics**  
 
-<img src="https://www.noppanit.com/wp-content/uploads/2014/03/20140302_141441.jpg" />
+<img src="/wp-content/uploads/2014/03/20140302_141441.webp" />
 
-<img src="https://www.noppanit.com/wp-content/uploads/2014/03/20140302_141348.jpg" />
+<img src="/wp-content/uploads/2014/03/20140302_141348.webp" />
 
-<img src="https://www.noppanit.com/wp-content/uploads/2014/03/20140302_141636.jpg" />
+<img src="/wp-content/uploads/2014/03/20140302_141636.webp" />
 
 **Price**  
 It&#8217;s only 15 TL for a day pass. 

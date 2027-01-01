@@ -8,7 +8,7 @@ It first started when I decided to delete almost all of my social networks (Face
 ## Apps
 The beginning of all thing; Apps. I'm still experimenting with this setup as I don't want to go to absolute minimum just yet.
 
-<img src="/wp-content/uploads/2018/06/iphone-screen.PNG" alt="iPhone Screen 2018" />
+<img src="/wp-content/uploads/2018/06/iphone-screen.webp" alt="iPhone Screen 2018" />
 
 These are the only apps I use in day to day life and work. I still download new apps from time to time but if I don't use it for 2 weeks straight I will just delete it immediately. 
 
