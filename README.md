@@ -100,6 +100,7 @@ bundle exec jekyll serve --livereload
 ├── _includes/           # Reusable HTML components
 ├── _layouts/            # Page templates
 ├── _posts/              # Blog posts (Markdown)
+├── _recipes/            # Recipe backup, not published
 ├── _site/               # Generated site (do not edit)
 ├── images/              # Site images
 ├── AGENTS.md            # Shared coding-agent instructions
@@ -107,8 +108,7 @@ bundle exec jekyll serve --livereload
 ├── Gemfile              # Ruby dependency constraints
 ├── Gemfile.lock         # Locked Ruby dependencies
 ├── index.html           # Homepage
-├── writing.html         # All journal posts at /writing/
-└── recipes.html         # Dynamic recipe index at /recipes/
+└── writing.html         # All journal posts at /writing/
 ```
 
 ## Writing Posts
@@ -138,16 +138,7 @@ Your post content here...
 
 ### Recipes
 
-`recipes.html` dynamically lists every post whose frontmatter includes `recipe: true`. Recipe posts can also provide a type and short summary:
-
-```yaml
----
-title: My Recipe
-recipe: true
-recipe_type: Dinner
-recipe_summary: A quick weeknight dish.
----
-```
+Recipes are no longer on this site. The Markdown files are kept in `_recipes/` as a backup for a separate recipe website. Jekyll does not build that folder.
 
 ## Deployment
 

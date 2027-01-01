@@ -3,7 +3,7 @@ title: Writing
 permalink: /writing/
 description: Every post on noppanit.com, by year.
 ---
-{% assign years = site.posts | where_exp: "post", "post.recipe != true" | group_by_exp: "post", "post.date | date: '%Y'" %}
+{% assign years = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
 {%- for year in years %}
 <section class="year">
   <h2>{{ year.name }}</h2>
