@@ -4,6 +4,7 @@ comments: true
 author: Noppanit Charassinvichai
 categories:
   - Blog
+hidden: bubble
 tags:
   - reflection
   - 2026

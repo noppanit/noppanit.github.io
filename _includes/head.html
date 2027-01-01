@@ -1,21 +1,30 @@
-<link href='{{ site.url }}/images/fav.png' rel='shortcut icon'>
-<link href='{{ site.url }}/stylesheets/style.css' rel='stylesheet' type='text/css' />
-<link href='{{ site.url }}/stylesheets/syntax.css' rel='stylesheet' type='text/css' />
-
-<meta content='width=device-width, initial-scale=1.0, user-scalable=no' name='viewport'>
-<meta content='text/html; charset=utf-8' http-equiv='content-type' />
-{% if page.date %}
-  <meta content='{{ site.url }}{{ page.url }}' property='og:url' />
-  <meta content="{{ page.content | strip_html | strip_newlines | truncate: 120 }}" property='og:description' />
-  <meta content="article" property="og:type" />
-{% else %}
-  <meta content='{{ site.url }}' property='og:url' />
-  <meta content="{{ site.description }}" property='og:description' />
-  <meta content="blog" property="og:type" />
-{% endif %}
-<!-- - -->
-
-{% if site.google_analytics and jekyll.environment == "production" %}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{%- if page.url == "/" -%}
+  {%- assign doc_title = "Noppanit: I build things, and teams that build them" -%}
+{%- else -%}
+  {%- assign doc_title = page.title | default: "Page not found" | append: " - " | append: site.title -%}
+{%- endif -%}
+{%- if page.date -%}
+  {%- assign doc_desc = page.recipe_summary | default: page.description -%}
+  {%- unless doc_desc -%}{%- assign doc_desc = page.excerpt | default: page.content | strip_html | normalize_whitespace | truncate: 155 -%}{%- endunless -%}
+{%- else -%}
+  {%- assign doc_desc = page.description | default: site.description -%}
+{%- endif -%}
+{%- assign canonical = page.url | replace: "index.html", "" | absolute_url %}
+<title>{{ doc_title | escape }}</title>
+<meta name="description" content="{{ doc_desc | escape }}">
+<meta name="theme-color" content="#F5F1E8">
+<link rel="canonical" href="{{ canonical }}">
+<meta property="og:title" content="{{ page.title | default: site.title | escape }}">
+<meta property="og:description" content="{{ doc_desc | escape }}">
+<meta property="og:url" content="{{ canonical }}">
+<meta property="og:type" content="{% if page.date %}article{% else %}website{% endif %}">
+<link rel="icon" href="{{ '/images/fav.png' | relative_url }}">
+<link rel="alternate" type="application/rss+xml" title="{{ site.title | escape }}" href="{{ '/feed.xml' | relative_url }}">
+<style>{% include site.css %}{% if page.url == "/" %}{% include home.css %}{% endif %}{% if content contains 'class="highlight"' %}{% include syntax.css %}{% endif %}</style>
+<script type="speculationrules">{"prefetch":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}</script>
+{%- if site.google_analytics and jekyll.environment == "production" %}
 <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics }}"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -23,15 +32,4 @@
   gtag('js', new Date());
   gtag('config', '{{ site.google_analytics }}');
 </script>
-{% endif %}
-
-{% if site.facebook_appid %}
-<meta content="{{ site.facebook_appid }}" property="fb:app_id" />
-<script>(function(d, s, id) {
-  var js, fjs = d.getElementsByTagName(s)[0];
-  if (d.getElementById(id)) return;
-  js = d.createElement(s); js.id = id;
-  js.src = "//connect.facebook.net/en_GB/all.js#xfbml=1&appId={{ site.facebook_appid }}";
-  fjs.parentNode.insertBefore(js, fjs);
-}(document, 'script', 'facebook-jssdk'));</script>
-{% endif %}
+{%- endif %}
